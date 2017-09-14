@@ -1,1 +1,1 @@
-Welcome to the HetSaul wiki!
+Expected Gurobi Errors
